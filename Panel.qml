@@ -3,6 +3,7 @@ import Quickshell.Io
 import Quickshell.Wayland
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // Omasend panel. Summoned/toggled through the shell host:
@@ -47,15 +48,15 @@ Item {
   }
 
   // ------------------------------------------------------------------ theme
-  property color background: Color.menu.background
-  property color foreground: Color.menu.text
-  property color border: Color.menu.border
+  property color background: Commons.Color.menu.background
+  property color foreground: Commons.Color.menu.text
+  property color border: Commons.Color.menu.border
   property var borderSpec: Border.surfaceSpec("menu", "border", border, Math.max(1, Style.space(2)))
-  property color selBg: Color.menu.selectedBackground
-  property color selText: Color.menu.selectedText
-  property color accent: Color.accent
-  property color urgent: Color.urgent
-  property color good: Color.accent
+  property color selBg: Commons.Color.menu.selectedBackground
+  property color selText: Commons.Color.menu.selectedText
+  property color accent: Commons.Color.accent
+  property color urgent: Commons.Color.urgent
+  property color good: Commons.Color.accent
   readonly property int cornerRadius: Style.cornerRadius
   property string fontFamily: Style.font.menuFamily
   property int contentMargin: Style.spacing.panelPadding

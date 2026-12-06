@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // Bar icon for the Omasend panel. A paper-plane glyph that toggles the panel
@@ -36,7 +37,7 @@ BarWidget {
       if (root.offersPending) bits.push("incoming offer")
       return bits.length ? "Omasend — " + bits.join(", ") : "Omasend"
     }
-    foreground: root.engineUp ? Color.accent : Color.muted
+    foreground: root.engineUp ? Commons.Color.accent : Commons.Color.muted
     fixedWidth: root.bar && root.bar.vertical ? -1 : Style.space(27)
     fixedHeight: root.bar && root.bar.vertical ? Style.space(26) : -1
     onPressed: function(b) {
@@ -52,7 +53,7 @@ BarWidget {
     width: Style.space(7)
     height: width
     radius: width / 2
-    color: (root.unread > 0 || root.offersPending) ? Color.urgent : Color.accent
+    color: (root.unread > 0 || root.offersPending) ? Commons.Color.urgent : Commons.Color.accent
     anchors.top: parent.top
     anchors.right: parent.right
     anchors.topMargin: Style.space(4)
